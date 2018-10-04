@@ -1,6 +1,7 @@
 Python Service for getting local temperature from rss
 
-TODO: 
+TODO:
+1. check and update python version. 
 1. find source to get temperature
 2. create python method to get external temperature from rss
 3. create service with reference on python method
