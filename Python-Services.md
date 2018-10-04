@@ -5,3 +5,4 @@ TODO:
 2. create python method to get external temperature from rss
 3. create service with reference on python method
 4. set service to automatically run on reboot
+5. access django db from phyton method (service) (https://stackoverflow.com/questions/31785593/how-to-access-django-database-from-another-application)
